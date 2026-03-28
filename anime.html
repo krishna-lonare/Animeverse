@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animeverse</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        .navbar-brand {
+
+            border-radius: 30%;
+
+        }
+
+        .logo {
+            border-radius: 25%;
+        }
+
+        .carousel {
+            border: 1px solid white;
+            width: 95%;
+            margin: auto;
+            border-bottom: 1px solid white;
+        }
+
+        .card {
+            width: 14rem !important;
+            
+            margin-bottom: 25px;
+        }
+
+        .card img {
+            height: 300px;
+            
+        }
+
+        .card img:hover {
+            transform: scale(1.1);
+            border: 1px solid white;
+        }
+
+        .container {
+            margin-top: 40px;
+        }
+
+        @media (max-width:500px) {
+
+            .row {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card {
+                width: 80% !important;
+            }
+        }
+        .leftimg{
+            margin-left: 5px;
+            border: 1px solid white;
+        }
+        
+        
+    </style>
+</head>
+
+<body class="bg-dark text-white">
+    
+
+    <nav class="navbar navbar-dark bg-dark fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img class="logo" height="30px" width="30px"
+                    src="https://wallpaperaccess.com/full/10713120.jpg" alt="animelogo"> Animeverse</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar"
+                aria-labelledby="offcanvasDarkNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Animeverse</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                        aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Anime</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Videos</a>
+                        </li>
+                        <li>
+                            <form class="d-flex mt-3" role="search">
+                                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                                <button class="btn btn-success" type="submit">Search</button>
+                            </form>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="2000">
+                <img src="https://wallpaperbat.com/img/219369-assorted-anime-characters-poster-hd-wallpaper.jpg"
+                    class="d-block w-100" alt="img1">
+            </div>
+            <div class="carousel-item" data-bs-interval="2000">
+                <img src="https://wallpaperbat.com/img/24292658-pastel-samurai-4096x2160.jpg" class="d-block w-100"
+                    alt="img2">
+            </div>
+            <div class="carousel-item" data-bs-interval="2000">
+                <img src="https://images.wallpapersden.com/image/download/anime-girl-in-gradient-evening-ocean_bW5tameUmZqaraWkpJRpZW5rrWdma2U.jpg"
+                    class="d-block w-100" alt="img3">
+            </div>
+        </div>
+
+    </div>
+
+    <div class="container">
+        <h3 class=" text-center p-3">----Popular movies----</h3>
+        <div class="row">
+            <div class="col">
+                <div class="card">
+                    <img src="https://th.bing.com/th/id/OIP.bs9UQaRNCKIjqHUI38z6cgHaLH?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
+                        class="card-img-top" alt="anime1">
+
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="https://i.pinimg.com/originals/f2/97/f0/f297f05fd26ac34b09708add4973ca15.jpg"
+                        class="card-img-top" alt="anime1">
+
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/d2/3f/65/d23f65c173599eda520103151eb333df.jpg"
+                        class="card-img-top" alt="anime1">
+
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.T2lgHn3gYVTkKh373KjYBAHaNL?w=759&h=1350&rs=1&pid=ImgDetMain&o=7&rm=3"
+                        class="card-img-top" alt="anime1">
+
+                </div>
+            </div>
+
+        </div>
+        <div class="row">
+            <div class="col">
+                <div class="card">
+                    <img src="https://i.pinimg.com/originals/20/bf/71/20bf7165e025efb6cb31f9af98bf7f32.jpg"
+                        class="card-img-top" alt="anime1">
+
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/0f/b0/c8/0fb0c80888f04bf6d70aab0e663a06d2.jpg"
+                        class="card-img-top" alt="anime1">
+
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/f5/e5/24/f5e5241cdf58fbffc21113f8a640af6d.jpg"
+                        class="card-img-top" alt="anime1">
+
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/5e/48/e6/5e48e6d8eed694575b42d7ae5022d36a.jpg"
+                        class="card-img-top" alt="anime1">
+
+                </div>
+            </div>
+
+        </div>
+        <div class="row">
+            <div class="col">
+                <div class="card">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.QqEdR1kTIMBveC9zTK7K4wAAAA?w=474&h=843&rs=1&pid=ImgDetMain&o=7&rm=3"
+                        class="card-img-top" alt="anime1">
+
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.9OpPiQ3baQ_3sIuEXqVzBAHaLH?w=730&h=1095&rs=1&pid=ImgDetMain&o=7&rm=3"
+                        class="card-img-top" alt="anime1">
+
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="https://assets.promptbase.com/DALLE_IMAGES/YtGbPF85gdO7jQEz6LAYTE2tiqo1/resized/1695402695125c_w_800x800.webp?alt=media&token=d87401b8-4e05-4c82-8f7f-334734bb5177"
+                        class="card-img-top" alt="anime1">
+
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="https://i.pinimg.com/originals/ee/c8/ca/eec8caa6daebe39aeb84f507c75903bb.jpg"
+                        class="card-img-top" alt="anime1">
+
+                </div>
+            </div>
+            
+
+        </div>
+
+
+    </div>
+    <nav aria-label="Page navigation example">
+  <ul class="pagination justify-content-center ">
+    <li class="page-item "><a class="page-link bg-dark" href="#">Previous</a></li>
+    <li class="page-item"><a class="page-link bg-dark " href="#">1</a></li>
+    <li class="page-item"><a class="page-link  bg-dark" href="#">2</a></li>
+    <li class="page-item"><a class="page-link  bg-dark" href="#">3</a></li>
+    <li class="page-item"><a class="page-link  bg-dark" href="#">Next</a></li>
+  </ul>
+</nav>
+
+    <dic class="container">
+        <h3 class="text-center p-3">-- get in touch --</h3>
+        <div class="row">
+            <div class="col">
+                <img height="350px" width="100%" class="leftimg"
+                    src="https://tse3.mm.bing.net/th/id/OIP.wLqbeZAUghYWKfmlwpB4xgHaNK?rs=1&pid=ImgDetMain&o=7&rm=3"
+                    alt="img">
+            </div>
+            <div class="col">
+                <form action="">
+                    <div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">Your Name</label>
+  <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+</div>
+       <div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">Email address</label>
+  <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+</div>
+<div class="mb-3">
+  <label for="exampleFormControlTextarea1" class="form-label">Message</label>
+  <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+</div>
+                </form>
+                <button type="button" class="btn btn-primary ">Submit</button>
+            </div>
+        
+        </div>
+        </div>
+    </dic>
+
+
+    <div class="text-center m-5 text-white">
+        <a href="#" class="nav-link mb-2 hov" style="font-size: 40px;"><i class="bi bi-arrow-up-circle"></i> </a>
+
+        <ul class="nav justify-content-center ">
+            <li class="nav-item ">
+                <a class="nav-link active  text-white" data-bs-toggle="modal" data-bs-target="#staticBackdrop" href="#">A-Z List</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-white" data-bs-toggle="modal" data-bs-target="#staticBackdrop"href="#">Recently added</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-white" data-bs-toggle="modal" data-bs-target="#staticBackdrop"href="#">Most Watched</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-white" data-bs-toggle="modal" data-bs-target="#staticBackdrop" href="#">FAQ</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-white" data-bs-toggle="modal" data-bs-target="#staticBackdrop" href="#">Upcoming</a>
+            </li>
+        </ul>
+
+        <div class="card-body">
+            <h5 class="card-title text-danger">Animeverse</h5>
+            <p class="card-text">Copyright &copy Animeverse.to. All rights reserved</p>
+
+
+        </div>
+        <!-- Button trigger modal -->
+<!-- <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+  Launch static backdrop modal
+</button> -->
+
+<!-- Modal -->
+<div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="staticBackdropLabel">Modal title</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        ...
+      </div>
+      <div class="modal-footer">
+        <!-- <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Understood</button> -->
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+
+</html>
